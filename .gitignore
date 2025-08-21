@@ -1,0 +1,28 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Colcon
+.colcon/
+.colconignore
+.colcon_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+
+# IDEs/editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ROS 2 test outputs
+test_results/
