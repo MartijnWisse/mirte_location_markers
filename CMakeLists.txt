@@ -22,6 +22,7 @@ install(PROGRAMS
   scripts/move_to_server.py
   scripts/marker_publisher.py
   scripts/pose_manager.py
+  scripts/simple_navigation_script.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
