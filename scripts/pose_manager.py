@@ -8,7 +8,7 @@ import rclpy
 from rclpy.node import Node
 
 from geometry_msgs.msg import Pose, PoseWithCovarianceStamped
-from mirte_location_markers.srv import GetStoredPose, StorePose  # <— NEW: StorePose
+from mirte_location_markers_msgs.srv import GetStoredPose, StorePose  # <— NEW: StorePose
 from ament_index_python.packages import get_package_share_directory
 
 
@@ -42,8 +42,8 @@ class PoseManager(Node):
 
         self.get_logger().info(
             "Pose manager services are ready:\n"
-            "  - /store_current_pose   (mirte_location_markers/srv/StorePose)\n"
-            "  - /get_stored_pose      (mirte_location_markers/srv/GetStoredPose)"
+            "  - /store_current_pose   (mirte_location_markers_msgs/srv/StorePose)\n"
+            "  - /get_stored_pose      (mirte_location_markers_msgs/srv/GetStoredPose)"
         )
 
     # ------------------ Callbacks ------------------

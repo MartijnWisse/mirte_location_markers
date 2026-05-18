@@ -7,14 +7,13 @@
   <maintainer email="m.wisse@tudelft.nl">mirte</maintainer>
   <license>Apache-2.0</license>
 
+  <depend>mirte_location_markers_msgs</depend>
+
   <!-- Build system -->
   <buildtool_depend>ament_cmake</buildtool_depend>
 
   <!-- Interface generation -->
-  <build_depend>rosidl_default_generators</build_depend>
   <build_depend>geometry_msgs</build_depend>  
-  <exec_depend>rosidl_default_runtime</exec_depend>
-  <member_of_group>rosidl_interface_packages</member_of_group>
 
   <!-- Runtime deps for your node -->
   <exec_depend>rclpy</exec_depend>

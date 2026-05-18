@@ -14,9 +14,9 @@ from geometry_msgs.msg import PoseStamped, PoseWithCovarianceStamped
 from nav2_msgs.action import NavigateToPose
 from ament_index_python.packages import get_package_share_directory
 
-from mirte_location_markers.srv import MoveTo        # label -> pose
-from mirte_location_markers.srv import MoveForward   # float32 meters
-from mirte_location_markers.srv import RotateCCW     # float32 degrees
+from mirte_location_markers_msgs.srv import MoveTo        # label -> pose
+from mirte_location_markers_msgs.srv import MoveForward   # float32 meters
+from mirte_location_markers_msgs.srv import RotateCCW     # float32 degrees
 
 
 class MoveToLocation(Node):
